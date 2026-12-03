@@ -7,7 +7,7 @@ Test versions (betas) of [Sleekmeeter](https://github.com/minimalhandle/SleekMee
 ## How to get them
 
 1. Install the newest test version from [Releases](../../releases) once (run the `-setup.exe`; your settings are kept).
-2. In Sleekmeeter, turn on **Settings → System & backup → Updates → Also offer test versions.**.
+2. In Sleekmeeter, turn on **Settings → System & backup → Updates → Also offer test versions**.
 
 From then on, new test versions appear as **Update to …** in Sleekmeeter's header. Turn the setting off to go back to full releases from the next one onwards.
 
